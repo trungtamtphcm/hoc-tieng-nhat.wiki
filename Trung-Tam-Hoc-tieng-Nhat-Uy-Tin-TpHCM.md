@@ -18,6 +18,6 @@ Cùng với tiếng Anh, tiếng Trung thì tiếng Nhật là một trong nhữ
 
 Với phương châm: "_chức năng cao nhất của nghề giáo không phải là truyền đạt kiến thức, mà là giúp cho học viên yêu và mưu cầu kiến thức_", trung tâm NEWSKY hướng tới sau các khóa học ít nhất là cơ bản, học viên có thể vận dụng được vào trong thực tế và có đam mê, khả năng tự nâng cao kiến thức bản thân mình... Vì việc học ngoại ngữ là lâu dài, nên việc truyền sự đam mê cho học viên chính là chìa khóa giúp học viên học ngoại ngữ nói chung hay tiếng Nhật nói riêng lâu dài và bền vững nhất.
 
-Để được tư vấn về các khóa học tiếng Nhật hay định hướng du học, xuất khẩu lao động, xin vui lòng liên hệ:
+_Để được tư vấn về các khóa học tiếng Nhật hay định hướng du học, xuất khẩu lao động, xin vui lòng liên hệ:_
 **Điện thoại:** 090 999 0130 - (08) 3601 6727
 **Địa chỉ:** 292 Âu Cơ, P.10, Q. Tân Bình, TpHCM (ngay ngã tư Âu Cơ - Lạc Long Quân, giáp các Quận 5, 6, 10, 11, Tân Phú, Bình Tân)
